@@ -31,6 +31,7 @@ let triangleArea = (base, height) => (base * height) / 2;
 // 5
 let getFullName = (firstName, lastName, age) => `${firstName} ${lastName} ${age}`;
 
+
 //////////////////////////
 
 // 6
