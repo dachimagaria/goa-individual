@@ -157,7 +157,7 @@
 //     }
 
 //     if(level >= 10){
-//         totalpoints += 50
+//         totalpoints += 50d
 //     }
 
 //     if(totalpoints > 500){
@@ -173,7 +173,7 @@
 // console.log(calculateGameScore("rezi" , 454 , 15 , 3 , 5 , true))
 
 
-
+de
 
 
 
